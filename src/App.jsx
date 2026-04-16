@@ -1,7 +1,9 @@
+import Home from "./pages/home/Home";
+
 const App = () => {
   return (
-    <div className="text-5xl">
-      s
+    <div>
+      <Home />
     </div>
   );
 };
